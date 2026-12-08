@@ -2,28 +2,26 @@
 
 码圈输入法是一款免费的中文输入法，支持 Windows、Android、Linux 与 HarmonyOS，提供拼音、双拼、形码、个人词库，以及按需开启的 AI 功能。
 
-[官方网站](https://maquan.app/) · [下载页面](https://maquan.app/download) · [GitHub Release 0.2.0](https://github.com/BG5ERH/MaQuanIME/releases/tag/v0.2.0) · [使用说明](https://maquan.app/guide) · [更新记录](https://maquan.app/changelog) · [隐私声明](https://maquan.app/privacy/)
+[官方网站](https://maquan.app/) · [下载页面](https://maquan.app/download) · [GitHub Release 0.2.1](https://github.com/BG5ERH/MaQuanIME/releases/tag/v0.2.1) · [使用说明](https://maquan.app/guide) · [更新记录](https://maquan.app/changelog) · [隐私声明](https://maquan.app/privacy/)
 
 当前公开稳定版：
 
-- Windows / Android / Linux：`0.2.0`；HarmonyOS 通过华为应用市场更新，以实际上架版本为准。
+- Windows / Android / Linux：`0.2.1`；HarmonyOS 通过华为应用市场更新，以实际上架版本为准。
 - MaQuanTableTool 码表工具：独立版本 `0.1.0`，Windows x64 便携程序。
 
 ## 本次更新
 
-**码圈输入法 v0.2.0**。全平台体验与效率升级：新增命令直通车、1 至 9 选重键自由定制、手机长按空格语音输入与多风格按键音效，Windows 新增游戏模式与主题自适应图标，形码智能整句更贴合个人输入习惯。
+**码圈输入法 v0.2.1**。全平台核心升级：搭载新一代本地智能整句引擎（内置标准模型并支持按需下载旗舰模型），词库升级极速增量云同步，新增常用语与剪贴板历史独立多端加密同步，码圈皮肤工坊支持单独删除与恢复原有按键。
 
-- **命令直通车**：输入引导符与自定义短码，即可一键打开网页、程序、应用或输入法内置功能。
-- **自由定制 1 至 9 选重键**：按个人输入习惯自定义第 1 至第 9 候选的选重键位，四端配置一致可用。
-- **长按空格语音输入（手机端）**：空编码时长按空格即可语音转文字，支持实时语音预览，并支持在 Android 端按需管理离线语音模型。
-- **多风格按键音效（手机端）**：提供多种按键音效风格与独立音量调节，静音与振动模式下自动保持安静。
-- **桌面游戏模式（Windows）**：开启后切换中英文不再弹出提示小窗，减少游戏与专注办公时的视觉干扰。
-- **主题自适应状态图标（Windows）**：状态图标与托盘图标自动适配系统浅色和深色主题，显示更清晰。
-- **形码智能整句进阶体验**：长句输出更贴合个人常用词与置顶词习惯，按主表编码直接输入单字更顺手。
-- **主流 Emoji 与快捷符号**：更新主流 Emoji 候选词库；手机端扩展 2、3 候选选重键并支持上下滚动浏览全部快捷符号。
-- **自定义形码构词源与高级编辑**：支持搭配自定义构词源文件进行形码造词，手机端新增外部编辑器联动修改高级配置。
+- **新一代本地智能整句引擎**：拼音与形码智能整句全面升级，随包内置标准模型离线可用，并支持在设置中按需下载旗舰模型，长句识别更准确流畅。
+- **极速增量词库云同步**：日常造词、调频与删词按增量轻量同步，响应更迅速；支持整理云端快照，并在替换或关联形码码表时无缝延续个人词库。
+- **常用语与剪贴板独立加密同步**：常用语与剪贴板历史可分别独立开关端到端加密同步，Windows、Linux、Android 与鸿蒙随时互通；手机端面板支持一键手动同步与顶栏快捷粘贴预览。
+- **最新词源与个人词频融合**：更新 2026 年度全网热门新词，与系统词库同等参与词频学习，高频新词随使用自动前移。
+- **码圈皮肤工坊单键自由定制**：支持单独删除或一键恢复键盘原有按键（如上档键等）及调整基础行键位顺序，手机端完整同步呈现。
+- **桌面端新皮肤与进阶体验（Windows / Linux）**：新增桌面内置皮肤「首道-蓝」，支持形码双向反查，Windows 高级编辑支持联动外部编辑器并带来更轻快的启动与更低内存占用。
+- **手机端外接键盘增强（Android / 鸿蒙）**：外接物理键盘支持 Shift + 数字 输出对应符号，本地 AI 与形码智能整句设置更精简直观。
 
-详见[本版说明](release-notes/RELEASE_NOTES_0.2.0.md)与[0.2.0 使用指南](https://maquan.app/guide/whats-new-0-2-0)。
+详见[本版说明](release-notes/RELEASE_NOTES_0.2.1.md)与[0.2.1 使用指南](https://maquan.app/guide/whats-new-0-2-1)。
 
 ## 主要功能
 
@@ -46,8 +44,8 @@
 
 | 平台 | 获取方式 |
 |---|---|
-| Windows | [MaQuanIME 0.2.0 安装程序](https://maquan.app/download) |
-| Android | [官网 APK 0.2.0](https://maquan.app/download) |
+| Windows | [MaQuanIME 0.2.1 安装程序](https://maquan.app/download) |
+| Android | [官网 APK 0.2.1](https://maquan.app/download) |
 | Linux | [DEB / RPM 与软件源](https://maquan.app/download) |
 | HarmonyOS | 通过华为应用市场安装；官网与本页不再提供 HAP 下载 —— 鸿蒙生产设备只接受应用市场那条分发链，别处拿到的包会提示来源不可信 |
 | macOS / iOS | 开发中 |
@@ -73,21 +71,21 @@ bash install-maquan-linux.sh
 Fcitx4：
 
 ```bash
-sudo apt install ./MaQuanIME-Linux-Fcitx4-0.2.0-amd64.deb
+sudo apt install ./MaQuanIME-Linux-Fcitx4-0.2.1-amd64.deb
 sudo reboot
 ```
 
 IBus：
 
 ```bash
-sudo apt install ./MaQuanIME-Linux-IBus-0.2.0-amd64.deb
+sudo apt install ./MaQuanIME-Linux-IBus-0.2.1-amd64.deb
 sudo reboot
 ```
 
 Fcitx5：
 
 ```bash
-sudo apt install ./MaQuanIME-Linux-Fcitx5-0.2.0-amd64.deb
+sudo apt install ./MaQuanIME-Linux-Fcitx5-0.2.1-amd64.deb
 sudo reboot
 ```
 
@@ -107,14 +105,14 @@ sudo reboot
 IBus：
 
 ```bash
-sudo dnf install ./MaQuanIME-Linux-IBus-0.2.0-1.x86_64.rpm
+sudo dnf install ./MaQuanIME-Linux-IBus-0.2.1-1.x86_64.rpm
 sudo reboot
 ```
 
 Fcitx5：
 
 ```bash
-sudo dnf install ./MaQuanIME-Linux-Fcitx5-0.2.0-1.x86_64.rpm
+sudo dnf install ./MaQuanIME-Linux-Fcitx5-0.2.1-1.x86_64.rpm
 sudo reboot
 ```
 
