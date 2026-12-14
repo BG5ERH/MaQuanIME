@@ -2,26 +2,28 @@
 
 码圈输入法是一款免费的中文输入法，支持 Windows、Android、Linux 与 HarmonyOS，提供拼音、双拼、形码、个人词库，以及按需开启的 AI 功能。
 
-[官方网站](https://maquan.app/) · [下载页面](https://maquan.app/download) · [GitHub Release 0.2.1](https://github.com/BG5ERH/MaQuanIME/releases/tag/v0.2.1) · [使用说明](https://maquan.app/guide) · [更新记录](https://maquan.app/changelog) · [隐私声明](https://maquan.app/privacy/)
+[官方网站](https://maquan.app/) · [下载页面](https://maquan.app/download) · [GitHub Release 0.2.3](https://github.com/BG5ERH/MaQuanIME/releases/tag/v0.2.3) · [使用说明](https://maquan.app/guide) · [更新记录](https://maquan.app/changelog) · [隐私声明](https://maquan.app/privacy/)
 
 当前公开稳定版：
 
-- Windows / Android / Linux：`0.2.1`；HarmonyOS 通过华为应用市场更新，以实际上架版本为准。
+- Windows / Android / Linux：`0.2.3`；HarmonyOS 通过华为应用市场更新，以实际上架版本为准。
 - MaQuanTableTool 码表工具：独立版本 `0.1.0`，Windows x64 便携程序。
 
 ## 本次更新
 
-**码圈输入法 v0.2.1**。全平台核心升级：搭载新一代本地智能整句引擎（内置标准模型并支持按需下载旗舰模型），词库升级极速增量云同步，新增常用语与剪贴板历史独立多端加密同步，码圈皮肤工坊支持单独删除与恢复原有按键。
+**码圈输入法 v0.2.3**。全平台体验与智能升级：新增融合前后文与剪贴板语义的上下文智能联想、形码全匹配模式（23全码匹配）、拼音独立检字范围与双拼辅助码精准筛词，统一桌面端双向反查并带来 Windows/Android 端到端加密文件与图片接力。
 
-- **新一代本地智能整句引擎**：拼音与形码智能整句全面升级，随包内置标准模型离线可用，并支持在设置中按需下载旗舰模型，长句识别更准确流畅。
-- **极速增量词库云同步**：日常造词、调频与删词按增量轻量同步，响应更迅速；支持整理云端快照，并在替换或关联形码码表时无缝延续个人词库。
-- **常用语与剪贴板独立加密同步**：常用语与剪贴板历史可分别独立开关端到端加密同步，Windows、Linux、Android 与鸿蒙随时互通；手机端面板支持一键手动同步与顶栏快捷粘贴预览。
-- **最新词源与个人词频融合**：更新 2026 年度全网热门新词，与系统词库同等参与词频学习，高频新词随使用自动前移。
-- **码圈皮肤工坊单键自由定制**：支持单独删除或一键恢复键盘原有按键（如上档键等）及调整基础行键位顺序，手机端完整同步呈现。
-- **桌面端新皮肤与进阶体验（Windows / Linux）**：新增桌面内置皮肤「首道-蓝」，支持形码双向反查，Windows 高级编辑支持联动外部编辑器并带来更轻快的启动与更低内存占用。
-- **手机端外接键盘增强（Android / 鸿蒙）**：外接物理键盘支持 Shift + 数字 输出对应符号，本地 AI 与形码智能整句设置更精简直观。
+- **上下文智能联想**：结合光标前文、后文及近期剪贴板语义，自动识别人名、专有名词与会话热词，长句录入与句中改词均更贴合语境。
+- **形码全匹配模式（23全码匹配）**：为形码智能整句新增严格按完整码长匹配候选的全匹配模式，降低重码干扰，并支持与全识别模式及两码模式随时切换。
+- **拼音独立检字范围**：支持针对拼音场景独立设定常用简体字或全量字符集过滤范围，并可通过快捷开关一键协同控制。
+- **双拼辅助码精准筛词**：充分尊重输入的直接与引导辅助码条件，精准锁定目标单字与词组，在整句联想与候选排序中依然稳定生效。
+- **桌面端双向反查统一**：Windows 与 Linux 的拼音与形码模式统一支持默认「拼→形」反查并按 Tab 键切换「形→拼」，自动沿用当前双拼方案与键位。
+- **跨设备文件与图片接力**：支持在 Windows 与 Android 在线版之间端到端加密互传文件与图片，一键接收并直接打开查看。
+- **十分钟级动态热词词库**：云端持续感知最新时政、财经、科技与热点用语并滚动下发，常用新词抬手可得。
+- **移动端边角触控优化**：提升 Android 与鸿蒙键盘边缘按键（如 Shift 与删除键）的防误触判定与状态保护，高频盲打更稳妥。
+- **Linux 全桌面能力对齐**：Fcitx5、Fcitx4 与 IBus 三框架全面同步最新整句与语境能力，并保持广泛的主流及国产 Linux 发行版兼容。
 
-详见[本版说明](release-notes/RELEASE_NOTES_0.2.1.md)与[0.2.1 使用指南](https://maquan.app/guide/whats-new-0-2-1)。
+详见[本版说明](release-notes/RELEASE_NOTES_0.2.3.md)与[0.2.3 使用指南](https://maquan.app/guide/whats-new-0-2-3)。
 
 ## 主要功能
 
@@ -44,8 +46,8 @@
 
 | 平台 | 获取方式 |
 |---|---|
-| Windows | [MaQuanIME 0.2.1 安装程序](https://maquan.app/download) |
-| Android | [官网 APK 0.2.1](https://maquan.app/download) |
+| Windows | [MaQuanIME 0.2.3 安装程序](https://maquan.app/download) |
+| Android | [官网 APK 0.2.3](https://maquan.app/download) |
 | Linux | [DEB / RPM 与软件源](https://maquan.app/download) |
 | HarmonyOS | 通过华为应用市场安装；官网与本页不再提供 HAP 下载 —— 鸿蒙生产设备只接受应用市场那条分发链，别处拿到的包会提示来源不可信 |
 | macOS / iOS | 开发中 |
@@ -71,21 +73,21 @@ bash install-maquan-linux.sh
 Fcitx4：
 
 ```bash
-sudo apt install ./MaQuanIME-Linux-Fcitx4-0.2.1-amd64.deb
+sudo apt install ./MaQuanIME-Linux-Fcitx4-0.2.3-amd64.deb
 sudo reboot
 ```
 
 IBus：
 
 ```bash
-sudo apt install ./MaQuanIME-Linux-IBus-0.2.1-amd64.deb
+sudo apt install ./MaQuanIME-Linux-IBus-0.2.3-amd64.deb
 sudo reboot
 ```
 
 Fcitx5：
 
 ```bash
-sudo apt install ./MaQuanIME-Linux-Fcitx5-0.2.1-amd64.deb
+sudo apt install ./MaQuanIME-Linux-Fcitx5-0.2.3-amd64.deb
 sudo reboot
 ```
 
@@ -105,14 +107,14 @@ sudo reboot
 IBus：
 
 ```bash
-sudo dnf install ./MaQuanIME-Linux-IBus-0.2.1-1.x86_64.rpm
+sudo dnf install ./MaQuanIME-Linux-IBus-0.2.3-1.x86_64.rpm
 sudo reboot
 ```
 
 Fcitx5：
 
 ```bash
-sudo dnf install ./MaQuanIME-Linux-Fcitx5-0.2.1-1.x86_64.rpm
+sudo dnf install ./MaQuanIME-Linux-Fcitx5-0.2.3-1.x86_64.rpm
 sudo reboot
 ```
 
